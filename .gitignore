@@ -1,3 +1,13 @@
+# Entorno virtual (usa el nombre de tu env)
+showz/
+
+# Archivos temporales de Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Datasets y archivos CSV pesados o sensibles
+/data/*.csv
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
