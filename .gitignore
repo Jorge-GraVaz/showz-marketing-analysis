@@ -6,7 +6,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Datasets y archivos CSV pesados o sensibles
-/data/*.csv
+/datasets/*.csv
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
